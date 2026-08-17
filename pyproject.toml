@@ -1,0 +1,10 @@
+[project]
+name = 'corpusdedupe-cli'
+version = '0.1.0'
+description = 'Near-duplicate paragraph detection for text corpora using shingle hashes and SQLite.'
+requires-python = '>=3.10'
+authors = [{ name = 'Astrid Holm' }]
+license = { text = 'MIT' }
+
+[project.scripts]
+corpusdedupe = 'corpusdedupe:main'
